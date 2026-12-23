@@ -8,16 +8,22 @@ track Claude Code, Cursor or any other tool. Plain ChatGPT chats aren't itemized
 aren't in those logs. If your plan shares one allowance between ChatGPT and Codex, chats only show up
 as a higher limit percentage at the next Codex reading.
 
+**Before you start:**
+
+- **You need Python 3.9 or newer.** Windows doesn't include it, but it's a free download from
+  [python.org](https://www.python.org/downloads/). To check what you have, run `py --version` on
+  Windows or `python3 --version` on a Mac or Linux.
+- **It opens as a web page in your browser.** There is no separate app window. The script runs a small
+  web app on your own computer (localhost) at http://127.0.0.1:8765, and other computers can't open it.
+  A console window stays open while it runs.
+
 ![Overview tab with made-up sample data](docs/overview.png)
 
 ## Run it
 
-You need Python 3.9 or newer. Windows doesn't include it, but it's a free download from
-[python.org](https://www.python.org/downloads/).
-
 1. On this page, choose **Code > Download ZIP** and unzip it.
 2. On Windows, double-click `run_watcher.bat`. On a Mac or Linux, run `python3 codex_watch.py`.
-3. Your browser opens http://127.0.0.1:8765. Leave the window open while you watch, and press Ctrl+C
+3. Your browser opens the page. Leave the console window open while you watch, and press Ctrl+C in it
    to stop.
 
 It has been used on Windows with the Codex desktop app. Mac and Linux should work too, but nobody has
