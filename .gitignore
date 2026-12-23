@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+# Codex logs hold your prompts and command output. Never commit them.
+*.jsonl
+*.jsonl.zst
